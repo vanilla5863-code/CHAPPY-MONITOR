@@ -17,7 +17,7 @@ Windows 11 · v0.1.0 Beta · ZIP
 
 ---
 
-[![Downloads](https://img.shields.io/github/downloads/vanilla5863-code/CHAPPY-MONITOR/total?label=Downloads)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases) [![Version](https://img.shields.io/github/v/release/&label=release)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/tag/v0.1.0-beta) ![OS](https://img.shields.io/badge/OS-Windows%2011-0078d4) ![Price](https://img.shields.io/badge/Price-FREE-4c1)
+[![Downloads](https://img.shields.io/github/downloads/vanilla5863-code/CHAPPY-MONITOR/total?label=Downloads)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases) [![Version](https://img.shields.io/github/v/release/vanilla5863-code/CHAPPY-MONITOR?include_prereleases&label=release)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/tag/v0.1.0-beta) ![OS](https://img.shields.io/badge/OS-Windows%2011-0078d4) ![Price](https://img.shields.io/badge/Price-FREE-4c1)
 
 [更新履歴 / Releases](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases)
 
