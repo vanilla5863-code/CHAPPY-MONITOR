@@ -1,0 +1,6 @@
+CHAPPY MONITOR v0.1.0 Beta — 利用条件 / Application terms
+© 2026 CHAPPY LAB
+
+個人・法人を問わず、商用環境を含め、無料でダウンロード、インストールおよび利用できます。CHAPPY MONITOR独自部分の無断再配布・販売は禁止します。公式配布リンクの共有は自由です。本製品は現状有姿で提供され、法令で許される範囲で保証および損害賠償責任を負いません。第三者ソフトウェアには各ライセンスが適用され、本条件はそれらの権利を制限しません。payload/licenses を参照してください。
+
+Permission is granted to download, install and use CHAPPY MONITOR free of charge for personal and business use, including commercial environments. Unauthorized redistribution or sale of the proprietary application portions is prohibited. Sharing the official download link is permitted. The application is provided as is, without warranty or liability to the extent permitted by applicable law. Third-party software is governed by its own licenses; these terms do not restrict rights granted by those licenses. See payload/licenses.
