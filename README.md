@@ -1,6 +1,27 @@
-# CHAPPY MONITOR v0.1.0 Beta
+# CHAPPY MONITOR
 
-Windows 11 x64向けの無料ゲーム用PCモニターです。独立したオーバーレイでPCの状態を表示します。
+Windows 11向けゲーム用PCモニター / PC monitoring overlay for Windows 11.
+
+<!-- CHAPPY-DOWNLOAD-START -->
+**v0.1.0 Beta · 2026-12-27 · CHAPPY LAB**
+
+## ⬇️ 最新版のダウンロードはこちら
+
+[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.0-beta/CHAPPY_MONITOR_v0.1.0_Beta_win-x64.zip)
+
+**[こちらからダウンロード（無料）](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.0-beta/CHAPPY_MONITOR_v0.1.0_Beta_win-x64.zip)**
+
+Windows 11 · v0.1.0 Beta · ZIP
+
+上の緑色のボタンをクリックすると、ダウンロードが始まります。
+
+---
+
+[![Downloads](https://img.shields.io/github/downloads/vanilla5863-code/CHAPPY-MONITOR/total?label=Downloads)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases) [![Version](https://img.shields.io/github/v/release/&label=release)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/tag/v0.1.0-beta) ![OS](https://img.shields.io/badge/OS-Windows%2011-0078d4) ![Price](https://img.shields.io/badge/Price-FREE-4c1)
+
+[更新履歴 / Releases](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases)
+
+<!-- CHAPPY-DOWNLOAD-END -->
 
 ## 動作環境
 - Windows 11 x64、管理者権限を持つユーザー
