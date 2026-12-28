@@ -1,19 +1,17 @@
 # CHAPPY MONITOR
 
-Windows 11向けゲーム用PCモニター / PC monitoring overlay for Windows 11.
-
-**v0.1.1 Beta · CHAPPY LAB**
+**v0.1.2 Beta · CHAPPY LAB**
 
 ## 最新版のダウンロード
 
-[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.1-beta/CHAPPY_MONITOR_v0.1.1_Beta_win-x64_Setup.exe)
+[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.2-beta/CHAPPY_MONITOR_v0.1.2_Beta_win-x64_Setup.exe)
 
-**[セットアップEXE（無料）](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.1-beta/CHAPPY_MONITOR_v0.1.1_Beta_win-x64_Setup.exe)**
+**[セットアップEXE（無料）](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.2-beta/CHAPPY_MONITOR_v0.1.2_Beta_win-x64_Setup.exe)**
 
-[ZIP版](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.1-beta/CHAPPY_MONITOR_v0.1.1_Beta_win-x64.zip) · [SHA256](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.1-beta/SHA256SUMS.txt)
+[ZIP版](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.2-beta/CHAPPY_MONITOR_v0.1.2_Beta_win-x64.zip) · [SHA256](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.2-beta/SHA256SUMS.txt)
 
 [![Downloads](https://img.shields.io/github/downloads/vanilla5863-code/CHAPPY-MONITOR/total?label=Downloads)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases)
-[![Version](https://img.shields.io/github/v/release/vanilla5863-code/CHAPPY-MONITOR?include_prereleases&label=release)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/tag/v0.1.1-beta)
+[![Version](https://img.shields.io/github/v/release/vanilla5863-code/CHAPPY-MONITOR?include_prereleases&label=release)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/tag/v0.1.2-beta)
 ![OS](https://img.shields.io/badge/OS-Windows%2011-0078d4)
 ![Price](https://img.shields.io/badge/Price-FREE-4c1)
 
@@ -32,11 +30,14 @@ CPU・GPUの温度、使用率、消費電力、RAM・VRAM、FPS（現在・平�
 ## 動作環境・導入方法
 1. Windows 11 x64 と [.NET 8 Desktop Runtime x64](https://dotnet.microsoft.com/download/dotnet/8.0) を用意してください。
 2. ハードウェア計測に必要な場合は [PawnIO](https://pawnio.eu/) を公式サイトから導入してください。
-3. リリースページから `CHAPPY_MONITOR_v0.1.1_Beta_win-x64_Setup.exe` を取得し、SHA256を確認して実行してください。管理者権限が必要です。署名がない場合はWindowsの警告が表示されることがあります。出所を確認できないファイルは実行しないでください。
+3. Releasesから `CHAPPY_MONITOR_v0.1.2_Beta_win-x64_Setup.exe` を取得し、SHA256を確認して実行してください。初回導入・手動セットアップには管理者権限が必要です。固定インストール版は以降の通常起動でUAC確認を求めない設計です。署名がない場合はWindowsの警告が表示されることがあります。出所を確認できないファイルは実行しないでください。
 4. 日本語のセットアップ画面でショートカットと自動起動を選択します。ZIP版は展開して Install.exe を実行します。
 5. タスクトレイのアイコンを右クリックして設定を開きます。FPSは自動認識または計測対象選択で使用します。
 
 新規導入時は通常表示、画面中央、文字サイズ30、FPS・時計・CPU/GPU各3項目を表示する設計です。更新時は既存設定を保持します。
+
+## アップデート
+設定画面またはタスクトレイから手動で更新確認できます。新版があれば内容を確認し、承認後に取得・SHA256照合・セットアップ起動を行う設計です。自動更新はありません。
 
 ## 不具合報告
 設定画面またはタスクトレイの「診断ログをコピー」を使用し、内容を確認してから症状とともに報告してください。自動送信はありません。
@@ -45,8 +46,7 @@ CPU・GPUの温度、使用率、消費電力、RAM・VRAM、FPS（現在・平�
 設定画面またはWindowsのインストール済みアプリからアンインストールし、設定保持・全削除・キャンセルを選択できます。共通依存ソフトは別管理です。
 
 ## Betaについて
-Windows 11の開発PCでビルド、更新後の画面および診断ログを確認済みです。新規導入時の初期値、FPS計測中の診断、他PC環境は未確認です。ハードウェアによって取得できないセンサーがあります。
+Windows 11の開発PCで上書き更新、設定保持、通常起動、CPU温度・電力、自動起動OFF時の手動起動、両方の更新確認ボタンを確認済みです。新版の取得・導入、今回の新規導入、FPS計測中の診断、他PC環境は未確認です。更新成功後の一時ファイル自動整理は未実装です。ハードウェアによって取得できないセンサーがあります。
 
 ## ライセンス
 CHAPPY LAB独自部分は個人・法人・商用利用無料です。無断再配布・販売は禁止し、公式配布リンクの共有は可能です。第三者コンポーネントには各ライセンスが適用されます。詳細は同梱のライセンス文書を参照してください。
-
