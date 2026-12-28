@@ -2,52 +2,51 @@
 
 Windows 11向けゲーム用PCモニター / PC monitoring overlay for Windows 11.
 
-<!-- CHAPPY-DOWNLOAD-START -->
-**v0.1.0 Beta · 2026-12-27 · CHAPPY LAB**
+**v0.1.1 Beta · CHAPPY LAB**
 
-## ⬇️ 最新版のダウンロードはこちら
+## 最新版のダウンロード
 
-[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.0-beta/CHAPPY_MONITOR_v0.1.0_Beta_win-x64.zip)
+[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.1-beta/CHAPPY_MONITOR_v0.1.1_Beta_win-x64_Setup.exe)
 
-**[こちらからダウンロード（無料）](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.0-beta/CHAPPY_MONITOR_v0.1.0_Beta_win-x64.zip)**
+**[セットアップEXE（無料）](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.1-beta/CHAPPY_MONITOR_v0.1.1_Beta_win-x64_Setup.exe)**
 
-Windows 11 · v0.1.0 Beta · ZIP
+[ZIP版](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.1-beta/CHAPPY_MONITOR_v0.1.1_Beta_win-x64.zip) · [SHA256](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.1-beta/SHA256SUMS.txt)
 
-上の緑色のボタンをクリックすると、ダウンロードが始まります。
-
----
-
-[![Downloads](https://img.shields.io/github/downloads/vanilla5863-code/CHAPPY-MONITOR/total?label=Downloads)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases) [![Version](https://img.shields.io/github/v/release/vanilla5863-code/CHAPPY-MONITOR?include_prereleases&label=release)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/tag/v0.1.0-beta) ![OS](https://img.shields.io/badge/OS-Windows%2011-0078d4) ![Price](https://img.shields.io/badge/Price-FREE-4c1)
+[![Downloads](https://img.shields.io/github/downloads/vanilla5863-code/CHAPPY-MONITOR/total?label=Downloads)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases)
+[![Version](https://img.shields.io/github/v/release/vanilla5863-code/CHAPPY-MONITOR?include_prereleases&label=release)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/tag/v0.1.1-beta)
+![OS](https://img.shields.io/badge/OS-Windows%2011-0078d4)
+![Price](https://img.shields.io/badge/Price-FREE-4c1)
 
 [更新履歴 / Releases](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases)
 
-<!-- CHAPPY-DOWNLOAD-END -->
+旧版 v0.1.0 Beta より最新版の利用を推奨します。
 
-## 動作環境
-- Windows 11 x64、管理者権限を持つユーザー
-- [.NET 8 Desktop Runtime x64](https://dotnet.microsoft.com/download/dotnet/8.0)（SDK不要）
-- 一部のハードウェアセンサーには [PawnIO](https://pawnio.eu/) が必要です。ドライバーは同梱しません。
+---
 
-## 導入・更新
-ZIPをすべて展開し、既存のCHAPPY MONITORをトレイから終了します。展開先で管理者としてPowerShellを開き、次を実行します。
 
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1
-```
+Windows 11向けの軽量なPC・FPSモニタリングツールです。
 
-実行ポリシーの指定はこのプロセスに限定されます。信頼できる公式配布物のみ実行してください。導入先は Program Files\CHAPPY LAB\CHAPPY MONITOR です。同じWindowsユーザーで導入・更新・削除してください。
+## 主な機能
+CPU・GPUの温度、使用率、消費電力、RAM・VRAM、FPS（現在・平均・最小・最大）、フレーム時間、時計を表示します。表示項目、順序、色、文字サイズ、位置、縦表示・2行表示を設定できます。
 
-## 機能
-CPU/GPUの温度・使用率・電力、RAM/VRAM、FPS・フレーム時間、時計。表示項目・順序・位置等はトレイの設定から変更できます。FPSはPresentMonのイベントに基づきます。ゲームへのコード注入やゲームメモリ改変は行いません。
+## 動作環境・導入方法
+1. Windows 11 x64 と [.NET 8 Desktop Runtime x64](https://dotnet.microsoft.com/download/dotnet/8.0) を用意してください。
+2. ハードウェア計測に必要な場合は [PawnIO](https://pawnio.eu/) を公式サイトから導入してください。
+3. リリースページから `CHAPPY_MONITOR_v0.1.1_Beta_win-x64_Setup.exe` を取得し、SHA256を確認して実行してください。管理者権限が必要です。署名がない場合はWindowsの警告が表示されることがあります。出所を確認できないファイルは実行しないでください。
+4. 日本語のセットアップ画面でショートカットと自動起動を選択します。ZIP版は展開して Install.exe を実行します。
+5. タスクトレイのアイコンを右クリックして設定を開きます。FPSは自動認識または計測対象選択で使用します。
 
-## 削除
-Windowsのインストールされているアプリ、またはアプリのメニューからアンインストールします。設定の保持・削除を選択できます。更新時の退避ファイルは自動削除されません。
+新規導入時は通常表示、画面中央、文字サイズ30、FPS・時計・CPU/GPU各3項目を表示する設計です。更新時は既存設定を保持します。
 
-## ベータ版の注意
-機器やゲームによって取得できない項目があります。すべてのゲームやアンチチートとの互換性を保証しません。クリーンPC、実ログオン時の自動起動、設定削除経路は未検証です。
+## 不具合報告
+設定画面またはタスクトレイの「診断ログをコピー」を使用し、内容を確認してから症状とともに報告してください。自動送信はありません。
 
-## 第三者ライセンス
-payload/licenses 内のライセンス・著作権通知・THIRD-PARTY-SOURCES.txt を参照してください。
+## アンインストール
+設定画面またはWindowsのインストール済みアプリからアンインストールし、設定保持・全削除・キャンセルを選択できます。共通依存ソフトは別管理です。
 
-## 利用条件
-© 2026 CHAPPY LAB。個人・法人とも無料。詳細は CHAPPY-MONITOR-LICENSE.txt を参照してください。
+## Betaについて
+Windows 11の開発PCでビルド、更新後の画面および診断ログを確認済みです。新規導入時の初期値、FPS計測中の診断、他PC環境は未確認です。ハードウェアによって取得できないセンサーがあります。
+
+## ライセンス
+CHAPPY LAB独自部分は個人・法人・商用利用無料です。無断再配布・販売は禁止し、公式配布リンクの共有は可能です。第三者コンポーネントには各ライセンスが適用されます。詳細は同梱のライセンス文書を参照してください。
+

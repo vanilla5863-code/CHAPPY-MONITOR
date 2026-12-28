@@ -1,0 +1,46 @@
+CHAPPY MONITOR v0.1.0 Beta - Third-party components
+Unmodified third-party dependency binaries are retained. For MPL-covered components, corresponding source is available under MPL-2.0 from the version-pinned repositories below.
+Windows x64 only: Mono.Posix.NETStandard and its native helpers are not included. All upstream notices of retained dependencies remain intact.
+
+BlackSharp.Core/1.0.7 / https://www.nuget.org/packages/BlackSharp.Core/1.0.7
+https://github.com/Blacktempel/BlackSharp/tree/c70b735c6cec123ee8a046ac4a0bc6c606f52cf0
+License: MPL-2.0
+
+DiskInfoToolkit/1.1.2 / https://www.nuget.org/packages/DiskInfoToolkit/1.1.2
+https://github.com/Blacktempel/DiskInfoToolkit/tree/25319eae5781e75bcf141e844ceab2afe94d40ea
+License: MPL-2.0
+
+HidSharp/2.6.4 / https://www.nuget.org/packages/HidSharp/2.6.4
+License: LICENSE.txt
+
+LibreHardwareMonitorLib/0.9.6 / https://www.nuget.org/packages/LibreHardwareMonitorLib/0.9.6
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/3d331e3370efb858411f19511373eff65a218701
+License: MPL-2.0
+
+RAMSPDToolkit-NDD/1.4.2 / https://www.nuget.org/packages/RAMSPDToolkit-NDD/1.4.2
+https://github.com/Blacktempel/RAMSPDToolkit/tree/3b47b960e0830fef344624ad5e389675d5f0a1ce
+License: MPL-2.0
+
+runtime.native.System.IO.Ports/10.0.3 / https://www.nuget.org/packages/runtime.native.System.IO.Ports/10.0.3
+https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+License: MIT
+
+System.CodeDom/10.0.2 / https://www.nuget.org/packages/System.CodeDom/10.0.2
+https://github.com/dotnet/dotnet/tree/44525024595742ebe09023abe709df51de65009b
+License: MIT
+
+System.IO.Ports/10.0.3 / https://www.nuget.org/packages/System.IO.Ports/10.0.3
+https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+License: MIT
+
+System.Management/10.0.2 / https://www.nuget.org/packages/System.Management/10.0.2
+https://github.com/dotnet/dotnet/tree/44525024595742ebe09023abe709df51de65009b
+License: MIT
+
+System.Threading.AccessControl/10.0.3 / https://www.nuget.org/packages/System.Threading.AccessControl/10.0.3
+https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+License: MIT
+PresentMon v2.3.1 / MIT / https://github.com/GameTechDev/PresentMon/tree/v2.3.1
+Microsoft.NETCore.App.Host.win-x64/8.0.34 / https://www.nuget.org/packages/Microsoft.NETCore.App.Host.win-x64/8.0.34 / NuGet MIT
+https://github.com/dotnet/runtime/tree/v8.0.34
+See Microsoft.NETCore.App.Host.win-x64_8.0.34/SOURCE-AND-LICENSE-INFORMATION.txt for SDK distribution terms. .NET Desktop Runtime 8 x64 is a separate prerequisite.
