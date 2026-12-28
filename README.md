@@ -1,17 +1,17 @@
 # CHAPPY MONITOR
 
-**v0.1.5 Beta · CHAPPY LAB**
+**v0.1.6 Beta · CHAPPY LAB**
 
 ## 最新版のダウンロード
 
-[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.5-beta/CHAPPY_MONITOR_v0.1.5_Beta_win-x64_Setup.exe)
+[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.6-beta/CHAPPY_MONITOR_v0.1.6_Beta_win-x64_Setup.exe)
 
-**[セットアップEXE（無料）](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.5-beta/CHAPPY_MONITOR_v0.1.5_Beta_win-x64_Setup.exe)**
+**[セットアップEXE（無料）](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.6-beta/CHAPPY_MONITOR_v0.1.6_Beta_win-x64_Setup.exe)**
 
-[ZIP版](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.5-beta/CHAPPY_MONITOR_v0.1.5_Beta_win-x64.zip) · [SHA256](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.5-beta/SHA256SUMS.txt)
+[ZIP版](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.6-beta/CHAPPY_MONITOR_v0.1.6_Beta_win-x64.zip) · [SHA256](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/download/v0.1.6-beta/SHA256SUMS.txt)
 
 [![Downloads](https://img.shields.io/github/downloads/vanilla5863-code/CHAPPY-MONITOR/total?label=Downloads)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases)
-[![Version](https://img.shields.io/github/v/release/vanilla5863-code/CHAPPY-MONITOR?include_prereleases&label=release)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/tag/v0.1.5-beta)
+[![Version](https://img.shields.io/github/v/release/vanilla5863-code/CHAPPY-MONITOR?include_prereleases&label=release)](https://github.com/vanilla5863-code/CHAPPY-MONITOR/releases/tag/v0.1.6-beta)
 ![OS](https://img.shields.io/badge/OS-Windows%2011-0078d4)
 ![Price](https://img.shields.io/badge/Price-FREE-4c1)
 
@@ -30,7 +30,7 @@ CPU・GPUの温度、使用率、消費電力、RAM・VRAM、FPS（現在・平�
 ## 動作環境・導入方法
 1. Windows 11 x64 と [.NET 8 Desktop Runtime x64](https://dotnet.microsoft.com/download/dotnet/8.0) を用意してください。
 2. ハードウェア計測に必要な場合は [PawnIO](https://pawnio.eu/) を公式サイトから導入してください。
-3. Releasesから `CHAPPY_MONITOR_v0.1.5_Beta_win-x64_Setup.exe` を取得し、SHA256を確認して実行してください。初回導入・手動セットアップには管理者権限が必要です。固定インストール版は以降の通常起動でUAC確認を求めない設計です。署名がない場合はWindowsの警告が表示されることがあります。出所を確認できないファイルは実行しないでください。
+3. Releasesから `CHAPPY_MONITOR_v0.1.6_Beta_win-x64_Setup.exe` を取得し、SHA256を確認して実行してください。初回導入・手動セットアップには管理者権限が必要です。固定インストール版は以降の通常起動でUAC確認を求めない設計です。署名がない場合はWindowsの警告が表示されることがあります。出所を確認できないファイルは実行しないでください。
 4. 日本語のセットアップ画面でショートカットと自動起動を選択します。ZIP版は展開して Install.exe を実行します。
 5. タスクトレイのアイコンを右クリックして設定を開きます。FPSは自動認識または計測対象選択で使用します。
 
@@ -57,7 +57,7 @@ Windows 11の開発PCでビルド・導入・ゲーム開始終了時の表示�
 ## ライセンス
 CHAPPY LAB独自部分は個人・法人・商用利用無料です。無断再配布・販売は禁止し、公式配布リンクの共有は可能です。第三者コンポーネントには各ライセンスが適用されます。詳細は同梱のライセンス文書を参照してください。
 
-## v0.1.5 Beta
+## v0.1.6 Beta
 
 ### 不具合修正
 - 一部のゲームでFPSがN/Aになる問題を修正しました。
@@ -72,3 +72,10 @@ CHAPPY LAB独自部分は個人・法人・商用利用無料です。無断再�
 
 FPS計測精度・長時間動作・計測負荷は未確認です。
 Beta版のため、すべてのゲームでの動作を保証するものではありません。
+
+
+## v0.1.6 Beta
+- 自由ドラッグによる項目配置
+- 矢印ボタンで2 DIP移動・長押し連続移動
+- 通常表示と2段表示の個別配置保存
+- AMDセンサー対応は保留
